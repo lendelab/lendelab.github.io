@@ -1,6 +1,6 @@
 {
   "orcid": "0000-0002-9657-5380",
-  "fetched": "2026-11-14T19:36:45Z",
+  "fetched": "2026-12-21T12:33:32Z",
   "works": [
     {
       "id": "doi:10.14201/0aq0397257278",
@@ -287,6 +287,31 @@
       "lang": "en"
     },
     {
+      "id": "doi:10.31234/osf.io/8ex59",
+      "type": "other",
+      "year": 2023,
+      "status": "published",
+      "authors": [
+        {
+          "family": "Benítez-Burraco",
+          "given": "Antonio"
+        },
+        {
+          "family": "Ivanova",
+          "given": "Olga"
+        }
+      ],
+      "title": "Properly addressing the issue of variation is crucial for improving our understanding of language as a cognitive faculty",
+      "container": "",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "publisher": "Society for the Improvement of Psychological Science",
+      "doi": "10.31234/osf.io/8ex59",
+      "url": "",
+      "lang": "en"
+    },
+    {
       "id": "doi:10.1037/neu0000886",
       "type": "article",
       "year": 2023,
@@ -395,6 +420,31 @@
       "pages": "1047-1070",
       "publisher": "",
       "doi": "10.22363/2687-0088-2021-25-4-1047-1070",
+      "url": "",
+      "lang": "en"
+    },
+    {
+      "id": "doi:10.31234/osf.io/6khb5",
+      "type": "other",
+      "year": 2021,
+      "status": "published",
+      "authors": [
+        {
+          "family": "Benítez-Burraco",
+          "given": "Antonio"
+        },
+        {
+          "family": "Ivanova",
+          "given": "Olga"
+        }
+      ],
+      "title": "Language retrogenesis as a window to language evolution",
+      "container": "",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "publisher": "Society for the Improvement of Psychological Science",
+      "doi": "10.31234/osf.io/6khb5",
       "url": "",
       "lang": "en"
     },
